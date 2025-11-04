@@ -1,0 +1,29 @@
+[project]
+name = "mcp-voice-to-text-server"
+version = "0.1.0"
+description = "MCP server with Whisper-based voice-to-text tools"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=0.9.0",
+    "openai-whisper>=20231117",
+    "sounddevice>=0.4.6",
+    "scipy>=1.11.0",
+    "numpy>=1.24.0",
+    "pyperclip>=1.8.2",
+    "torch>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0.0",
+    "black>=23.0.0",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_backend"
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
